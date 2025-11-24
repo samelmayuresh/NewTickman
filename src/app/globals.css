@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #A3E635;
+  --color-brand-card: #FDF6E3;
+  --color-brand-accent-yellow: #F4D03F;
+  --color-brand-accent-purple: #E8A2F2;
+  --color-brand-text: #000000;
+  --color-brand-border: #000000;
+  --font-mono: var(--font-space-mono);
+}
+
+@layer base {
+
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-brand-border);
+  }
+}
+
+body {
+  background-color: theme('colors.brand-bg');
+  color: theme('colors.brand-text');
+  font-family: var(--font-mono), monospace;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-mono), monospace;
+  font-weight: 700;
+  text-transform: uppercase;
+}
