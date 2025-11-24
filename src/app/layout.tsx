@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { Space_Mono } from "next/font/google";
+import Script from "next/script";
 import Sidebar from "@/components/Sidebar";
 import GlobalLoader from "@/components/GlobalLoader";
 import StyledComponentsRegistry from "@/lib/registry";
@@ -25,6 +26,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <Script
+        async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4613480934503997"
+        crossOrigin="anonymous"
+        strategy="afterInteractive"
+      />
       <body
         className={`${spaceMono.variable} antialiased bg-brand-bg text-brand-text h-screen flex overflow-hidden`}
       >
